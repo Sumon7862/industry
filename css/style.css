@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+nav {
+    transition: all 0.3s ease;
+}
+
+nav.scrolled {
+    background-color: rgba(0, 0, 0, 0.6); /* scroll করলে হালকা কালো ব্যাকগ্রাউন্ড */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.list{
+    cursor: pointer;
+}
+.list:hover{
+    color: red;
+}
+       
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  background: #111;
+  padding: 20px 0;
+  border-top: 2px solid #222;
+  border-bottom: 2px solid #222;
+}
+
+.marquee-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 40px;
+  animation: scroll 30s linear infinite;
+}
+
+.marquee-content span {
+  font-size: 48px;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 2px white;
+  letter-spacing: 2px;
+}
+
+.icon {
+  width: 35px;
+  height: 35px;
+  filter: drop-shadow(0 0 2px #ff0000);
+}
+
+@keyframes scroll {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
